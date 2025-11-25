@@ -1,6 +1,14 @@
 # Country Codes 
 (based on ISO 3166)
-Last updated: 11/25/25 11:11 EST
+Last updated: 11/25/25 15:45 EST
+
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Purpose | Standard | Dataset to Use | Example
+-- | -- | -- | --
+ReliefWeb / OCHA / UN APIs | ISO 3166-1 alpha-3 (3-letter) | New countries-iso3.json | MX → MEX
+Geofencing, subdomains, flags, languages, X, Starlink, sat-to-cell, everything else | ISO 3166-1 alpha-2 (2-letter) | Current data/countries.json (249 rows) | MX → MX
+
+
 
 <google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Code | Country name (using title case) | Year | ccTLD | Notes |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
